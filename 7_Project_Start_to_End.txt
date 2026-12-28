@@ -1,0 +1,14 @@
+HOW THE PROJECT WAS BUILT
+1. Listed what the website needs.
+2. Built the home page (index.html).
+3. Added colours and layout (css).
+4. Added the college banner, photos, menus and submenus.
+5. Built the ERP login and three dashboards (erp.html, src/js/erp.js).
+6. Improved colours, IDs, passwords and timetables after reviewing.
+7. Checked it in a browser and on a friend's phone.
+8. Uploaded to GitHub and hosted on Vercel.
+
+API used: No API was written or called by our code, and there is no server or
+database. Fonts are loaded from the Google Fonts web service.
+Languages: HTML, CSS, JavaScript. No Python or JSON files are needed.
+Help used: the code was written with Claude, an AI assistant.

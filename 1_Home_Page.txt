@@ -1,0 +1,11 @@
+HOME PAGE
+Files used: index.html, src/css/style.css, src/js/home.js, assets/images folder
+
+index.html    What you see: top line, college banner, menu, photos, founder,
+              principal, vision, courses, faculty, notices and contact.
+src/css/style.css Colours, fonts and layout.
+src/js/home.js    Opens menus and submenus, and changes the banner photos.
+
+To add a department or other submenu entry, edit CONTENT in src/js/home.js:
+const CONTENT={'academics/departments':['Mathematics','Physics']};
+(These department names are only examples.)

@@ -1,0 +1,10 @@
+ERP LOGIN
+Files used: erp.html, src/css/erp.css (plus src/css/style.css), src/js/erp.js
+
+erp.html    The login box and the space where a dashboard appears.
+src/css/erp.css Login and dashboard colours.
+src/js/erp.js   Checks the ID and password, creates sample student records,
+            and builds the three dashboards.
+
+Steps: choose Principal, Faculty or Student, type the ID and password,
+then click Log in. Log out is at the bottom.

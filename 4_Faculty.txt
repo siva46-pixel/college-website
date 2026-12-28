@@ -1,0 +1,6 @@
+FACULTY DASHBOARD (code: src/js/erp.js, colour: green)
+- HOD, B.Sc Computer Science: attendance, SGPA, CGPA and results for
+  Data Science, AI and IoT
+- Lecturers: timetable from Monday to Saturday, 10:00 to 5:00,
+  lunch 1:00 to 2:00
+All figures are sample data.

@@ -1,0 +1,27 @@
+/* ERP login and dashboard styles */
+.box{max-width:420px;margin:auto}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+#dash{color-scheme:light;--ink:#141414;--soft:#444;--line:#e2e2e2;--bg:#fff;background:#fff;color:#141414;padding:24px;border-radius:10px;border-top:10px solid var(--t)}
+#dash[data-r=principal]{--t:#0b4fb3;--tint:#eaf2ff}
+#dash[data-r=faculty]{--t:#0f7a3d;--tint:#e8f7ee}
+#dash[data-r=student]{--t:#6b2fb3;--tint:#f3ecfc}
+#dash h2,#dash h3,#dash .big{color:var(--t)}
+#dash h2::after{background:var(--t)}
+#dash th{background:var(--t);color:#fff}
+#dash tr:nth-child(even) td{background:var(--tint)}
+#dash .people>div{background:var(--tint);border-color:var(--t)}
+#dash select{border-color:var(--t)}
+#dash #out{background:var(--t);border-color:var(--t);color:#fff}
+#erp>section{background:radial-gradient(circle at top,#36322c,#0f0e0d 75%)}
+#login{background:#f6eedb;padding:28px;border-radius:14px;border:2px solid #c6a15b}
+#dash{color-scheme:dark;--ink:#fbf3df;--soft:#e4d9bd;--line:#ffffff2e;--bg:var(--deep);color:var(--ink);background:linear-gradient(155deg,var(--t),var(--deep));border:2px solid var(--a);border-radius:18px;box-shadow:0 18px 40px #0007}
+#dash[data-r=principal]{--t:#8a4a17;--deep:#2b1404;--a:#f6dfae}
+#dash[data-r=faculty]{--t:#0e5443;--deep:#04201b;--a:#e9d3a1}
+#dash[data-r=student]{--t:#3d2a85;--deep:#130b30;--a:#e9cf8b}
+#dash h2,#dash h3,#dash .big{color:var(--a)}
+#dash h2::after{background:var(--a)}
+#dash th{background:var(--a);color:#17120a}
+#dash tr:nth-child(even) td{background:#ffffff12}
+#dash .people>div{background:#ffffff14;border:1px solid var(--a);border-top-width:4px}
+#dash select{border-color:var(--a)}
+#dash #out{background:var(--a);border-color:var(--a);color:#17120a}

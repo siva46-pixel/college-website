@@ -1,0 +1,6 @@
+PRINCIPAL DASHBOARD (code: src/js/erp.js, colour: copper)
+- Total students: 2000 (1st year 700, 2nd year 660, 3rd year 640)
+- Attendance by year and by class
+- Fees by year: paid, half paid, not paid
+- Pass percentage for semesters 1 to 5 (6th semester is internship)
+All figures are sample data.

@@ -1,0 +1,7 @@
+STUDENT DASHBOARD (code: src/js/erp.js, colour: violet)
+Each student sees only their own:
+- Student ID and class
+- Attendance and fee status
+- CGPA, semester SGPA and subject results (out of 10)
+- Class timetable, Monday to Saturday
+All figures are sample data.
